@@ -20,6 +20,7 @@ Track major external references to keep this guide current.
 | [MiDojo (asago-ai/midojo)](https://github.com/asago-ai/midojo) | Open-source tool | 2026-10-01 | Evidence-backed | Apache-2.0; Red Hat developer preview (Aug 2026). |
 | [Ziran (taoq-ai/ziran)](https://github.com/taoq-ai/ziran) | Open-source tool | 2026-10-01 | Author-described | Apache-2.0; MCP and A2A adapters confirmed in README. Attack-vector counts are the author's; contributed by the author (#22). |
 | [HOL — AI Coding Agent Runtime Security Benchmark](https://hol.org/guard/research/ai-coding-agent-runtime-security-benchmark) | Benchmark | 2026-10-01 | Vendor-described | Compares agents' native controls with the publisher's own product (HOL Guard); fixture-based, does not measure exploit resistance, latency, or false positives. Reviewed via search results (site blocked from the review environment). Suggested by the publisher in #18. |
+| [Ironheights (Frank-Masciopinto/ironheights)](https://github.com/Frank-Masciopinto/ironheights) | Open-source tool | 2026-12-01 | Author-described | Apache-2.0; npm `ironheights@0.37.0`, MCP server and GitHub Action confirmed in README. Detection is rule-based and benchmark numbers are self-reported; contributed by the author. |
 
 ## Update Process
 1. Validate links and publication status quarterly.
