@@ -1645,6 +1645,36 @@ ziran multi-agent-scan --target target.yaml
 *Contributed by the tool's author; capabilities are author-described and not independently benchmarked.*
 
 ---
+
+#### 17. **Ironheights - Frank-Masciopinto**
+
+Local-first static scanner for agent skills (a `SKILL.md` plus its bundled scripts) and MCP tool definitions, aimed at the agentic supply-chain step in this guide (ASI04, and MCP Attacks 1 and 2): it reviews a skill or tool *before* an agent installs or trusts it. It flags instruction overrides and hidden text, credential-file and secret reads, remote-exec install steps (pipe-to-shell, encoded payloads), persistence and outbound data flows, and maps each finding to OWASP LLM Top 10, OWASP Agentic Top 10 and MITRE ATLAS IDs. It can pin the reviewed bytes in a lock file so a later "rug-pull" change fails the install, and diff MCP tool descriptions against a saved manifest. `scan` never executes the files it reads; an optional `sandbox run` executes a skill once in a throwaway, network-less container and reports undeclared writes, hosts and child processes.
+
+```bash
+npx ironheights@0.37.0 scan ./path/to/skill
+npx ironheights@0.37.0 scan ./skills --sarif ironheights.sarif --fail-on high
+npx ironheights@0.37.0 install ./path/to/skill --write-lock skill.lock.json
+npx -y ironheights@0.37.0 mcp     # stdio MCP server: check_skill, tool_manifest_check
+```
+
+**Features:**
+- Rule-based detection of skill and tool-description poisoning with rule ID, file, line, evidence and a fix per finding
+- Findings tagged with OWASP LLM, OWASP Agentic and MITRE ATLAS references
+- Hash-pinned installs (`--write-lock` / `--lock`) and MCP tool-description drift checks for rug-pull testing
+- Opt-in sandboxed single run with no network, recording files written, hosts tried and processes spawned
+- Text, JSON, SARIF, Markdown and HTML output; exit codes and a GitHub Action for CI gating; no account or telemetry
+
+**Best For:** Pre-install review of third-party agent skills and MCP tools, and building fixtures for agentic supply-chain tests
+
+**Limitations:** Early (public since October 2026) and mostly rule-based, so it misses many plain-language attacks; the benchmark numbers in its repo are self-reported.
+
+**License:** Apache-2.0
+
+**GitHub:** [Frank-Masciopinto/ironheights](https://github.com/Frank-Masciopinto/ironheights) *(validated 2026-12)* · [ironheights.dev](https://www.ironheights.dev)
+
+*Contributed by the tool's author; capabilities are author-described and not independently benchmarked.*
+
+---
 <a id="commercial-platforms"></a>
 
 ### Commercial Platforms
@@ -1784,6 +1814,7 @@ The newest wave targets the agent/orchestration layer specifically (tool-call hi
 | **Darkmoon** | Open (GPL-3.0) | Free | Very High | Medium | Self-hosted autonomous pentesting with exploit proof |
 | **MiDojo** | Open (Apache-2.0) | Free | High | Medium | In-environment agent injection testing |
 | **Ziran** | Open | Free | High | Medium | Tool-chain and multi-agent testing |
+| **Ironheights** | Open (Apache-2.0) | Free | High | Low | Pre-install skill and MCP tool supply-chain review |
 | **⭐ [AVERSYN — Cogensec](https://cogensec.com/aversyn)** | **Commercial / proprietary** | Contact Cogensec | Autonomous multi-agent (vendor-described) | Not assessed | **Code, app, API, and identity validation with reproducible evidence** |
 | **Mindgard** | Commercial | $$$ | Very High | Low | Enterprise compliance |
 | **Lakera** | Commercial | $$$ | High | Low | Production protection |
@@ -3292,6 +3323,7 @@ These back the 2025–2026 incidents, statistics, and framework updates added in
 - [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Self-hosted autonomous AI pentesting over MCP
 - [MiDojo](https://github.com/asago-ai/midojo) - Man-in-the-middle red teaming for AI agents (asago / Red Hat)
 - [Ziran](https://github.com/taoq-ai/ziran) - Graph-based tool-chain and multi-agent security testing (TaoQ AI)
+- [Ironheights](https://github.com/Frank-Masciopinto/ironheights) - Static scanner and install pinning for agent skills and MCP tool definitions
 
 **Commercial:**
 
@@ -3494,6 +3526,7 @@ This guide draws from research and best practices established by:
 - [@gilarel](https://github.com/gilarel) — DeepKeep AI Security Platform ([#21](https://github.com/requie/AI-Red-Teaming-Guide/pull/21))
 - [@MBK-fr](https://github.com/MBK-fr) — Darkmoon, self-hosted autonomous AI penetration testing ([#23](https://github.com/requie/AI-Red-Teaming-Guide/pull/23))
 - [@leoneperdigao](https://github.com/leoneperdigao) — Ziran, graph-based tool-chain and multi-agent security testing ([#22](https://github.com/requie/AI-Red-Teaming-Guide/pull/22), landed via [#27](https://github.com/requie/AI-Red-Teaming-Guide/pull/27))
+- [@Frank-Masciopinto](https://github.com/Frank-Masciopinto) — Ironheights, static scanning and install pinning for agent skills and MCP tools
 
 ---
 

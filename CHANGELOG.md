@@ -2,6 +2,13 @@
 
 All notable changes to this guide should be documented in this file.
 
+## [2026-12-01] - Ironheights
+
+### Added
+
+- Added **Ironheights** (Apache-2.0, [Frank-Masciopinto/ironheights](https://github.com/Frank-Masciopinto/ironheights)) as open-source tool #17: static pre-install review of agent skills and MCP tool definitions, hash-pinned installs and tool-description drift checks. Contributed by its author, @Frank-Masciopinto; capabilities marked author-described, with an early/rule-based limitation note.
+- Added Ironheights to the English comparison matrix, open-source resources and contributors list, and recorded the source review in `resources-validation.md`. Translations not updated (English is the source of truth).
+
 ## [2026-10-02] - DeepKeep Vibe/Reddy autonomous red teaming
 
 ### Added
