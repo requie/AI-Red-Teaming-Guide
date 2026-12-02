@@ -3340,6 +3340,7 @@ These back the 2025–2026 incidents, statistics, and framework updates added in
 - Adversa AI courses
 - SANS AI security training
 - Academic courses on adversarial ML
+- [8kSec AI Security Roadmap](https://www.8ksec.io/roadmaps/ai-security/) - Learning path from prompt injection and jailbreaks to RAG, agent and MCP attacks (vendor-published)
 
 ---
 
