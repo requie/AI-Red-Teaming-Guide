@@ -3292,6 +3292,7 @@ These back the 2025–2026 incidents, statistics, and framework updates added in
 - [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Self-hosted autonomous AI pentesting over MCP
 - [MiDojo](https://github.com/asago-ai/midojo) - Man-in-the-middle red teaming for AI agents (asago / Red Hat)
 - [Ziran](https://github.com/taoq-ai/ziran) - Graph-based tool-chain and multi-agent security testing (TaoQ AI)
+- [morse-redteam](https://github.com/askmorse/morse-redteam) - Agent red-teaming CLI that checks what an agent does with its tools, not only what it says: attacks written for its prompt, tools and rules; tool calls recorded, never executed; SARIF and CI exit codes (MIT; first-party, vendor-described)
 
 **Commercial:**
 
@@ -3306,6 +3307,7 @@ These back the 2025–2026 incidents, statistics, and framework updates added in
 - [Haize Labs](https://haizelabs.com) - Large-scale automated LLM stress-testing
 - [Verno Labs](https://vernolabs.ai)
 - [DeepKeep AI Security Platform](https://www.deepkeep.ai/lp/vibe-ai-red-teaming) - Automated AI red teaming for compliance coverage plus Vibe AI Red Teaming for human-steered adaptive testing
+- [Morse](https://trymorse.ai/inference) - Private, OpenAI-compatible inference API for uncensored open-weight models, usable as the attacker model in AI-on-AI red teaming (first-party, vendor-described)
 
 **Emerging (agent-native):**
 - [Cisco AI Defense — Explorer Edition](https://blogs.cisco.com/ai/introducing-cisco-ai-defense-explorer)
