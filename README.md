@@ -3353,6 +3353,7 @@ These back the 2025–2026 incidents, statistics, and framework updates added in
 - [Google AI Safety](https://ai.google/safety/)
 - [NeuralTrust AI Security Blog](https://neuraltrust.ai/blog)
 - [aiArch: Red-teaming your LLM system](https://aiarch.dev/workflows/red-teaming-llm-systems) - Workflow for attacking your own LLM app before release: attack-surface mapping, an automated promptfoo suite, per-release and scheduled cadences, and two as-built red-team failures (first-party, vendor-described).
+- [Turning the Tables on AI Attackers](https://oumuamuawarden.hashnode.dev/turning-the-tables-using-a-honeypot-to-achieve-rce-against-cyber-agents) - Controlled honeypot study showing how to verify which side of an agent interaction executed a diagnostic command.
 
 ---
 
