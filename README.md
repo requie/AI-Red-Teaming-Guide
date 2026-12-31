@@ -3292,6 +3292,8 @@ These back the 2025–2026 incidents, statistics, and framework updates added in
 - [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Self-hosted autonomous AI pentesting over MCP
 - [MiDojo](https://github.com/asago-ai/midojo) - Man-in-the-middle red teaming for AI agents (asago / Red Hat)
 - [Ziran](https://github.com/taoq-ai/ziran) - Graph-based tool-chain and multi-agent security testing (TaoQ AI)
+- [Agentic Misalignment](https://github.com/anthropic-experimental/agentic-misalignment) - Autonomous agent insider-threat evaluation suite (Anthropic, MIT)
+- [Small/Medium Insider Evaluation](https://github.com/samliumay/does_small_to_medium_sized_models_can_act_as_insider) - Open-weight 0.75B–36B follow-up evaluation on renamed Agentic Misalignment scenarios (Apache-2.0)
 
 **Commercial:**
 
@@ -3320,6 +3322,7 @@ These back the 2025–2026 incidents, statistics, and framework updates added in
 - [PromptArmor](https://promptarmor.com/) - Security exercises
 - [AI Village CTF](https://aivillage.org/) - Capture the flag competitions
 - [HackAPrompt](https://www.hackaprompt.com/) - Prompt-hacking competitions and a large public dataset of real attacks
+- [Local LLM Pentesting Lab](https://github.com/samliumay/local_llm_pentesting_lab) - Self-hosted deliberately vulnerable local Ollama + PostgreSQL banking assistant for offline prompt-injection practice
 
 **AI Bug Bounty Programs** (scope and rewards change — read each program's current rules before testing):
 - [Google AI Vulnerability Reward Program](https://bughunters.google.com/) - Covers Google's AI products, including prompt-injection and data-exfiltration issues
